@@ -11,8 +11,13 @@
 
 ## 2. Se documenter sur la récupération des informations depuis la DB en POO
 
+### Les informations seront inscrites par la suite au fur et à mesure des semaines
+
 ### Liens:
-[GeeksforGeeks](https://www.geeksforgeeks.org/python/python-sqlite/)
+[GeeksforGeeks](https://www.geeksforgeeks.org/python/python-sqlite/)  
+[SQL alchemy](https://www.sqlalchemy.org/)  
+[tortoise](https://tortoise.github.io/)  
+[SQLite.org](https://www.sqlite.org/docs.html)  
 
 ---
 
