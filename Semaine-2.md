@@ -2,7 +2,7 @@
 
 # informations TKINTER:
 
-## piste 1 : Customtkinter
+## piste 1 : Customtkinter (choisie)
 - pour installer customtkinter il faut aller dans le terminal pycharm et ecrire : pip install customtkinter
 - [doc customtkinter](https://customtkinter.tomschimansky.com/documentation/)
 - [tuto utiliser ctk](https://customtkinter.tomschimansky.com/tutorial/)
