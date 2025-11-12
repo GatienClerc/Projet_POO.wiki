@@ -1,8 +1,8 @@
 # Réalisations:
 
 ## Création de la maquette:
-[maquette projet POO.drawio](https://github.com/user-attachments/files/23502873/maquette.projet.POO.drawio)
-<img width="3670" height="650" alt="maquette projet POO drawio" src="https://github.com/user-attachments/assets/7a08493c-b8c0-4c2b-bb33-62d437190baf" />
+[maquette projet POO.drawio](https://github.com/user-attachments/files/23503489/maquette.projet.POO.drawio)
+<img height="700" alt="maquette projet POO drawio" src="https://github.com/user-attachments/assets/67fe4bbb-65f8-46d7-ab43-d8ef80a03a94" />
 
 ---
 
