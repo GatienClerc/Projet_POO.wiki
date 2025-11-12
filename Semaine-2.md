@@ -7,6 +7,10 @@
 - [ttkbootstrap](https://ttkbootstrap.readthedocs.io/en/latest/)  
 
 ## piste 2 : Customtkinter
+- pour installer customtkinter il faut aller dans le terminal pycharm et ecrire : pip install customtkinter
+- [doc customtkinter](https://customtkinter.tomschimansky.com/documentation/)
+- [tuto utiliser ctk](https://customtkinter.tomschimansky.com/tutorial/)
+
 
 ## liens:
 
