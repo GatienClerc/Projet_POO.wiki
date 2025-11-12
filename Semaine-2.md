@@ -1,6 +1,6 @@
 # Réalisations
 
-# informations TKINTER:
+# informations TKINTER :
 
 ## piste 1 : Customtkinter (choisie)
 On a choisi customtkinter car c'est de loin l'option la plus populaire et la plus simple à utiliser.
