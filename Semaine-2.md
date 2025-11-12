@@ -7,8 +7,8 @@
 ---
 
 ## modification des schéma MCD & MLD
-![projetPOO_MCD_V2](https://github.com/user-attachments/assets/9ee75e39-dd2c-4feb-b9d7-d871692de81b)
-![projetPOO_MLD_V2](https://github.com/user-attachments/assets/8d660030-31f3-493d-a5e9-356eb11c1dd3)
+![projetPOO_MCD_V2](https://github.com/user-attachments/assets/1147b7a9-5994-4520-8e84-8f5068084e02)
+![projetPOO_MLD_V2](https://github.com/user-attachments/assets/48cfb8da-f55e-442a-a516-7b0e96b77712)
 
 ---
 
