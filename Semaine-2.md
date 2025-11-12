@@ -2,7 +2,7 @@
 
 # Création de la maquette:
 [maquette projet POO.drawio](https://github.com/user-attachments/files/23502873/maquette.projet.POO.drawio)
-<img width="4135" height="825" alt="maquette projet POO drawio" src="https://github.com/user-attachments/assets/c0c00c67-8235-46ea-b660-4fde5a7423d5" />
+<img width="4135" height="750" alt="maquette projet POO drawio" src="https://github.com/user-attachments/assets/c0c00c67-8235-46ea-b660-4fde5a7423d5" />
 
 # informations TKINTER :
 
