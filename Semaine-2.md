@@ -17,6 +17,12 @@
 
 ---
 
+## Diagramme de classe ORM
+
+![projetPOO_UML_orm](https://github.com/user-attachments/assets/e13ec06c-2ef7-4b67-929d-4a583632fb8f)
+
+---
+
 ## informations TKINTER :
 
 ### piste 1 : Customtkinter (choisie)
