@@ -1,7 +1,7 @@
 # Objectif:
 1. Créer la maquette graphique
 2. Diagramme de classe ORM
-3. voir les sur couches TK
+3. voir les surcouches TK
 
 # Réalisations:
 
