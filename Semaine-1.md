@@ -9,7 +9,7 @@
 
 ---
 
-## 2. Se documenter sur la récupération des informations depuis la DB en POO
+## 2. Ce documenter sur la récupération des informations depuis la DB en POO
 
 ### Les informations seront inscrites par la suite au fur et à mesure des semaines
 
