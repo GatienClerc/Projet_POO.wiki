@@ -19,7 +19,7 @@
 
 ## Diagramme de classe ORM
 
-<img width="1008" height="762" alt="diagrame de classe orm" src="https://github.com/user-attachments/assets/5a86479c-6510-4f17-90b3-90c85152b810" />
+<img width="1008" alt="diagrame de classe orm" src="https://github.com/user-attachments/assets/fec68ef3-e875-45fe-9385-90505012f786" />
 
 ---
 
