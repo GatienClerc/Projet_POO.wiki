@@ -19,7 +19,7 @@
 
 ## Diagramme de classe ORM
 
-![projetPOO_UML_orm](https://github.com/user-attachments/assets/e13ec06c-2ef7-4b67-929d-4a583632fb8f)
+<img width="1008" height="762" alt="diagrame de classe orm" src="https://github.com/user-attachments/assets/5a86479c-6510-4f17-90b3-90c85152b810" />
 
 ---
 
