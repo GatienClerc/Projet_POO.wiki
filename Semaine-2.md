@@ -19,7 +19,8 @@
 
 ## Diagramme de classe ORM
 
-<img width="1008" alt="diagrame de classe orm" src="https://github.com/user-attachments/assets/fec68ef3-e875-45fe-9385-90505012f786" />
+[diagrame de classe.drawio](https://github.com/user-attachments/files/23562242/diagrame.de.classe.drawio)
+
 
 ---
 
