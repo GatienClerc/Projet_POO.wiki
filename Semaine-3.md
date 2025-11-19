@@ -6,7 +6,7 @@
 ---
 # Use case:
 ### Iago :
-* louer un livre
+* Louer un livre
 * Publier un livre
 ### Jason : 
 * ajout client  
