@@ -17,5 +17,5 @@
 | Scénario | Qui | Quoi | Comment|
 | ----------- | ------------------ | -------------------------- | --------------------------------------------------------------------------------------- |
 | N°1 | Administrateur bob| Ajoute un livre à la Base de donnée | 1. a 
-| N°2 | Thomas, bibliothécaire | Ajouter un nouveau livre | 
+| N°2 | Thomas, bibliothécaire | Ajouter un nouveau livre | 1. Se connecter via Login.<p> 2. Ouvrir la fonctionnalité « Nouveau livre ».<p> 3. Saisir les informations du livre (titre, auteur, année, genre, code-barres).<p> 4. Vérifier que les champs obligatoires sont complets.<p> 5. Contrôler si le livre existe déjà dans la base.<p> 6. Confirmer l’ajout du livre.<p> 7. Publier le nouveau livre dans le système.
 
