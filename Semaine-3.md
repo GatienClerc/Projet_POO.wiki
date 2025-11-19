@@ -6,7 +6,7 @@
 ---
 # Use case:
 ### Iago :
-* Louer un livre
+* Confirmer si le livre est emprunté
 * Publier un nouveau livre
 * Rendre un livre emprunté 
 ### Jason : 
