@@ -7,4 +7,7 @@
 # Use case:
 ### Iago :
 ### Jason : 
+* ajout client  
+* affichage listes livres
+* affichage livre en particulier
 ### Gatien : 
