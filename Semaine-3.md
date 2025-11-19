@@ -4,19 +4,13 @@
 3. se renseigner sur MVC (Model Vue Controller), TK, customtk, un ORM le plus documenter (terminer a la maison si ce n'est pas fini) 
 
 ---
-# Use case:
-### Iago :
-* Confirmer si le livre est emprunté
-* Publier un nouveau livre
-* Rendre un livre emprunté 
-### Jason : 
-* Créer client  
-* Afficher listes livres
-* Afficher livre en particulier
-### Gatien : 
-* Voir l'historique des livres
-* Supprimer un livre
-* Modifier un livre
+# Use cases:
+## Admin  
+<img alt="use cases Admin" src="https://github.com/user-attachments/assets/7aa93054-4f55-4bf3-9879-14e4ad47884c" />  
+  
+## Bibliothécaire  
+<img alt="use cases Bibliothécaire" src="https://github.com/user-attachments/assets/308670f6-2320-4c72-919c-e4729173a8dd" />  
+
 
 ---
 # scénario
