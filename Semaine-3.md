@@ -23,5 +23,5 @@
 | Scénario | Qui | Quoi | Comment|
 | ----------- | ------------------ | -------------------------- | --------------------------------------------------------------------------------------- |
 | N°1 | Administrateur bob| Ajoute un livre à la Base de donnée | 1. a 
-| Paragraph | Text |
+| N°2 | Thomas, bibliothécaire | Ajouter un nouveau livre | 
 
