@@ -20,8 +20,8 @@
 
 ---
 # scénario
-| Syntax | Description |
-| ----------- | ----------- |
-| Header | Title |
+| Scénario | Qui | Quoi | Comment|
+| ----------- | ------------------ | -------------------------- | --------------------------------------------------------------------------------------- |
+| N°1 | Administrateur bob| Ajoute un livre à la Base de donnée | 
 | Paragraph | Text |
 
