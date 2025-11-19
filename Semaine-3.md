@@ -10,10 +10,10 @@
 * Publier un nouveau livre
 * Rendre un livre emprunté 
 ### Jason : 
-* créer client  
-* afficher listes livres
-* afficher livre en particulier
+* Créer client  
+* Afficher listes livres
+* Afficher livre en particulier
 ### Gatien : 
-* créer un livre
-* supprimer un livre
-* modifier un livre
+* Voir l'historique des livres
+* Supprimer un livre
+* Modifier un livre
