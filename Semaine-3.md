@@ -10,9 +10,8 @@
   
 ## Bibliothécaire  
 <img alt="use cases Bibliothécaire" src="https://github.com/user-attachments/assets/308670f6-2320-4c72-919c-e4729173a8dd" />  
-
-
 ---
+
 # scénario
 | Scénario | Qui | Quoi | Comment|
 | ----------- | ------------------ | -------------------------- | --------------------------------------------------------------------------------------- |
