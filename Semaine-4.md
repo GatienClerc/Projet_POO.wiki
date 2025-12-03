@@ -16,3 +16,5 @@
 # Front End: (éffectué)
 1. Création d'une liste assets
 2. Création du template CustomTkinter
+
+pour les prochaines fois il faudra separer les fichiers entre eux, les placer dans le main et commencer à construire le front end.
