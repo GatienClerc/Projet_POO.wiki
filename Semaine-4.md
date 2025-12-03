@@ -4,3 +4,9 @@
 3. Si possible commencer à faire l'interface en CTK
 
 ---
+
+# Back End: (éffectué)
+1. Tests fonctionnement SQLAlchemy
+2. Création de la BDD avec l'ORM
+3. séparations des classes dans plusieurs fichiers .py et création d'un fichier pour tout importer
+4. Ajout de fonctions d'ajout, modifications, suppression et recherche pour les livres
