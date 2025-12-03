@@ -10,3 +10,9 @@
 2. Création de la BDD avec l'ORM
 3. séparations des classes dans plusieurs fichiers .py et création d'un fichier pour tout importer
 4. Ajout de fonctions d'ajout, modifications, suppression et recherche pour les livres
+
+---
+
+# Front End: (éffectué)
+1. Création d'une liste assets
+2. Création du template CustomTkinter
