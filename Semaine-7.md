@@ -5,7 +5,7 @@
 
 # Back End: (éffectué)
 - avancement dans l'ORM
-- correction du profqui  montre sont ORM
+- correction du prof qui  montre sont ORM
 - inspiration et correction de notre ORM
 
 ---
