@@ -6,7 +6,8 @@
 ---
 
 # Back End: (éffectué)
-
+1. création de la BDD officiellement
+2. organisation des différentes classes (l’élément le plus ambigu)
 
 ---
 
