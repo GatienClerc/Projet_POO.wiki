@@ -4,11 +4,12 @@
 ---
 
 # Back End: (éffectué)
-avancement dans l'ORM
-correction du profqui  montre sont ORM
-inspiration et correction de notre ORM
+-avancement dans l'ORM
+-correction du profqui  montre sont ORM
+-inspiration et correction de notre ORM
 
 ---
 
 # Front End: (éffectué)
+-
 création des de l'interface graphique
