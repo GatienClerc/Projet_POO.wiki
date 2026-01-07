@@ -6,9 +6,9 @@
 ---
 
 # Back End: (éffectué)
-1. tests fonctionnement de SQLAlchemy
-1. tests création base de donnée
-1. tests CRUD (Create Read Update Delete) pour une table quelconque
+- tests fonctionnement de SQLAlchemy
+- tests création base de donnée
+- tests CRUD (Create Read Update Delete) pour une table quelconque
 
 ---
 
