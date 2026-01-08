@@ -12,5 +12,5 @@
 ---
 
 # Front End: (éffectué)
-- finir les interfaces graphique
-- lier le front-end aux back-end
+- le main a été fini du codé graphique et est prêt a accueillir le ORM
+- toutes les fenêtres ont été retravaillé une dernière fois pour une meilleur compréhension du code pour l'équipe backend
