@@ -11,4 +11,6 @@
 ---
 
 # Front End: (éffectué)
-- création des de l'interface graphique
+- toutes les fenêtres on été faites
+- les fenêtres on été retravaillés pour être ouverte en tant que frame et non pages
+- reorganisation du code 
