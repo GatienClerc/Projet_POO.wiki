@@ -13,3 +13,6 @@
 ---
 
 # Front End: (éffectué)
+on a travaillé a 2 dessus et nous nous sommes réparti les fenetres a faire :
+- sur 9 fenêtres 4 on été faites
+- la liste d'assets à été agrandi
