@@ -12,3 +12,7 @@
 ---
 
 # Front End: (éffectué)
+
+- la liste assets à été mise au commum
+- sur les 9 fenêtres 7 on été faites
+- on a commencé a créer le main qui servira a la navigation
