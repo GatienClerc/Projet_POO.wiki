@@ -14,3 +14,12 @@
 # Front End: (éffectué)
 - le main a été fini du codé graphique et est prêt a accueillir le ORM
 - toutes les fenêtres ont été retravaillé une dernière fois pour une meilleur compréhension du code pour l'équipe backend
+
+---
+#commentaire de fin
+1. a faire
+- terminer la liaison enter le front-end et le back-end.
+- le back-end est pas fonctionnelle totalement
+- ect
+2. amélioration possible
+- a grandir la fenêtre et redimensionner
